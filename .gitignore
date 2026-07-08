@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+dataset/
+data_raw/
+deepquestai_extracted/
+deepquestai_fire_smoke.zip
+
+# Optional model files
+# *.h5
+# *.keras
